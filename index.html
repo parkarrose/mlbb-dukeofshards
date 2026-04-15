@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aamon MLBB Guide</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: white;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #020617;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #38bdf8;
+    }
+
+    header h1 {
+      color: #38bdf8;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+
+    h2 {
+      margin-bottom: 10px;
+      color: #38bdf8;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 12px;
+      width: 100%;
+      border: none;
+      border-radius: 8px;
+      background: #38bdf8;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #0ea5e9;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      opacity: 0.7;
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 22px;
+      }
+
+      h2 {
+        font-size: 18px;
+      }
+
+      .card {
+        padding: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Aamon MLBB Guide</h1>
+  <p>Best build, tips & tricks to dominate 🗡️</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>🔥 Best Build</h2>
+    <p>Magic Penetration + Burst Damage build recommended.</p>
+    <ul>
+      <li>Arcane Boots</li>
+      <li>Calamity Reaper</li>
+      <li>Holy Crystal</li>
+      <li>Divine Glaive</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>⚔️ Skills Combo</h2>
+    <p>Use Skill 1 → Skill 2 → Ultimate for maximum burst.</p>
+  </div>
+
+  <div class="card">
+    <h2>💡 Pro Tips</h2>
+    <p>Stay hidden and attack when enemies are low HP.</p>
+    <button onclick="showTip()">Get Random Tip</button>
+    <p id="tip"></p>
+  </div>
+
+</div>
+
+<footer>
+  <p>Made for MLBB players 🎮</p>
+</footer>
+
+<script>
+  const tips = [
+    "Always target squishy heroes first",
+    "Use bushes to stay hidden",
+    "Don’t engage without ultimate",
+    "Farm early, dominate late game"
+  ];
+
+  function showTip() {
+    const random = tips[Math.floor(Math.random() * tips.length)];
+    document.getElementById("tip").innerText = random;
+  }
+</script>
+
+</body>
+</html>
